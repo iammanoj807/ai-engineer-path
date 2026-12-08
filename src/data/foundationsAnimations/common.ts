@@ -11,6 +11,6 @@ export const num = (value: number | string) => String(value).replace(/^-/, '−'
 
 /** A dark readout box with one coloured line per entry. */
 export const panel = (lines: [string, string][], x = 8, y = 8, w = 170) => [
-    rect('panel', x, y, w, 10 + lines.length * 18, { rx: 8, fill: '#0d1117e6', stroke: C.faint, sw: 1 }),
+    rect('panel', x, y, w, 10 + lines.length * 18, { rx: 8, fill: '#121a2ae6', stroke: C.faint, sw: 1 }),
     lines.map(([value, color], i) => label(`pl${i}`, x + 10, y + 14 + i * 18, value, color, { size: 12 })),
 ];

@@ -355,7 +355,7 @@ const chooser = (): AnimationSpec => {
         nodes.map(([id, name, x, y, color]) => block(`n-${id}`, x, y, id === 'q1' || id === 'q2' ? 170 : id === 'start' ? 160 : 100, id.startsWith('q') ? 50 : 34, name, color, on.includes(id))),
         arrow('e1', 160, 48, 110, 82, { stroke: C.grey }), arrow('e2', 240, 48, 290, 82, { stroke: C.grey }),
         arrow('e3', 96, 134, 96, 170, { stroke: C.grey }), arrow('e4', 296, 134, 300, 170, { stroke: C.grey }),
-        rect('case', 20, 214, 360, 22, { rx: 6, fill: '#0d1117e6', stroke: C.faint, sw: 1, text: caseText, size: 10.5 }),
+        rect('case', 20, 214, 360, 22, { rx: 6, fill: '#121a2ae6', stroke: C.faint, sw: 1, text: caseText, size: 10.5 }),
     ];
     return {
         title: 'Prompt first, RAG for knowledge, fine-tune for behaviour',

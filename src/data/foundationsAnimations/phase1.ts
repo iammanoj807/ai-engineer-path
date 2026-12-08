@@ -46,7 +46,7 @@ import { num } from './common';
 const label = (id: string, x: number, y: number, value: string, color: string = C.ink, o: { size?: number; anchor?: 'start' | 'middle' | 'end'; mono?: boolean } = {}) =>
     text(id, x, y, value, { size: o.size ?? 13, fill: color, weight: 700, anchor: o.anchor ?? 'start', mono: o.mono ?? true });
 
-const matLabel = (value: string, color: string = C.ink) => rect('mat', 8, 8, 8 + value.length * 7.6, 24, { rx: 6, fill: '#0d1117e6', stroke: C.faint, sw: 1, text: value, textColor: color, size: 12, mono: true, weight: 700 });
+const matLabel = (value: string, color: string = C.ink) => rect('mat', 8, 8, 8 + value.length * 7.6, 24, { rx: 6, fill: '#121a2ae6', stroke: C.faint, sw: 1, text: value, textColor: color, size: 12, mono: true, weight: 700 });
 
 // ============ f1-t1 · Vectors, span and basis ============
 
@@ -155,7 +155,7 @@ const determinants = (): AnimationSpec => {
         planePoly('sq', p, square, m, { fill: tint(color, 0.45), stroke: color, sw: 2.5 }),
         vec('i', p, ...apply(m, 1, 0), C.green),
         vec('j', p, ...apply(m, 0, 1), C.pink),
-        rect('panel', 262, 14, 128, 74, { rx: 8, fill: '#0d1117e6', stroke: color, sw: 1.5 }),
+        rect('panel', 262, 14, 128, 74, { rx: 8, fill: '#121a2ae6', stroke: color, sw: 1.5 }),
         label('det', 326, 38, det, color, { anchor: 'middle', size: 16 }),
         label('note', 326, 64, note, C.ink, { anchor: 'middle', size: 11, mono: false }),
         matLabel(mat),
@@ -226,7 +226,7 @@ const dotProduct = (): AnimationSpec => {
                 ? label('al', toPx(p, ax, ay + 0.5)[0] - (`a = [${round(ax, 1)}, ${round(ay, 1)}]`.length * 12 * 0.6) / 2, toPx(p, ax, ay + 0.5)[1], `a = [${round(ax, 1)}, ${round(ay, 1)}]`, C.cyan, { size: 12 })
                 : label('al', ...toPx(p, ax + 0.2, ay + 0.3), `a = [${round(ax, 1)}, ${round(ay, 1)}]`, C.cyan, { size: 12 }),
             label('bl', p.cx + 4, p.cy + 18, 'b = [1, 0]', C.pink, { size: 12 }),
-            rect('panel', 262, 12, 130, 36, { rx: 8, fill: '#0d1117e6', stroke: shadowColor, sw: 1.5 }),
+            rect('panel', 262, 12, 130, 36, { rx: 8, fill: '#121a2ae6', stroke: shadowColor, sw: 1.5 }),
             label('dot', 327, 30, `a·b = ${round(ax, 1)}`, shadowColor, { anchor: 'middle', size: 15 }),
             extra,
         ]);
@@ -322,7 +322,7 @@ const pca = (): AnimationSpec => {
         return values.reduce((s, v) => s + v * v, 0) / (values.length - 1);
     };
     const bad = theta + (80 * Math.PI) / 180;
-    const readout = (value: string, color: string) => [rect('panel', 8, 8, 160, 30, { rx: 8, fill: '#0d1117e6', stroke: color, sw: 1.5 }), label('read', 88, 23, value, color, { anchor: 'middle', size: 12 })];
+    const readout = (value: string, color: string) => [rect('panel', 8, 8, 160, 30, { rx: 8, fill: '#121a2ae6', stroke: color, sw: 1.5 }), label('read', 88, 23, value, color, { anchor: 'middle', size: 12 })];
     const grid = planeGrid('g', p);
     return {
         title: 'PCA: find the direction where the data spreads most',
@@ -347,7 +347,7 @@ const derivative = (): AnimationSpec => {
     const f = (x: number) => x * x;
     const base: Part[] = [axisLines('ax', a, 'x', 'f(x) = x²'), fnPath('curve', a, f, { stroke: C.cyan, sw: 3 })];
     // Top centre: the curve climbs out of both top corners, and no slope line reaches the middle of the top edge.
-    const readout = (value: string, color: string) => [rect('panel', 130, 14, 140, 30, { rx: 8, fill: '#0d1117e6', stroke: color, sw: 1.5 }), label('read', 200, 29, value, color, { anchor: 'middle', size: 12 })];
+    const readout = (value: string, color: string) => [rect('panel', 130, 14, 140, 30, { rx: 8, fill: '#121a2ae6', stroke: color, sw: 1.5 }), label('read', 200, 29, value, color, { anchor: 'middle', size: 12 })];
     const secant = (x0: number, h: number, caption: string) => {
         const slope = (f(x0 + h) - f(x0)) / h;
         return frame(caption, [
@@ -411,7 +411,7 @@ const gradient = (): AnimationSpec => {
     const S = 0.3; // arrow length per unit of gradient
     const at: [number, number] = [1.5, 1];
     const base: Part[] = [planeGrid('g', p, I2, { color: '#1c2630' }), rings, dot('me', ...toPx(p, ...at), C.yellow, 6)];
-    const readout = (value: string, color: string) => [rect('panel', 8, 8, 160, 30, { rx: 8, fill: '#0d1117e6', stroke: color, sw: 1.5 }), label('read', 88, 23, value, color, { anchor: 'middle', size: 12 })];
+    const readout = (value: string, color: string) => [rect('panel', 8, 8, 160, 30, { rx: 8, fill: '#121a2ae6', stroke: color, sw: 1.5 }), label('read', 88, 23, value, color, { anchor: 'middle', size: 12 })];
     const gx = vec('gx', p, at[0] + 3 * S, at[1], C.green, { from: at });
     const gy = vec('gy', p, at[0], at[1] + 4 * S, C.pink, { from: at });
     const g = vec('grad', p, at[0] + 3 * S, at[1] + 4 * S, C.yellow, { from: at, sw: 4 });
@@ -441,7 +441,7 @@ const gradient = (): AnimationSpec => {
 const learningRate = (): AnimationSpec => {
     const a = axes(40, 14, 336, 186, -7.5, 7.5, 0, 56);
     const base: Part[] = [axisLines('ax', a, 'w', 'f(w) = w²'), fnPath('curve', a, w => w * w, { stroke: C.cyan, sw: 2.5, n: 120 }), line('zero', px(a, 0), a.y + a.h, px(a, 0), a.y + a.h + 6, { stroke: C.dim })];
-    const readout = (value: string, color: string) => [rect('panel', 262, 12, 132, 30, { rx: 8, fill: '#0d1117e6', stroke: color, sw: 1.5 }), label('read', 328, 27, value, color, { anchor: 'middle', size: 13 })];
+    const readout = (value: string, color: string) => [rect('panel', 262, 12, 132, 30, { rx: 8, fill: '#121a2ae6', stroke: color, sw: 1.5 }), label('read', 328, 27, value, color, { anchor: 'middle', size: 13 })];
     const run = (lr: number, count: number) => {
         const ws = [4];
         for (let k = 0; k < count; k++) ws.push(ws[ws.length - 1] * (1 - 2 * lr));
@@ -829,7 +829,7 @@ const convex = (): AnimationSpec => {
             vec('gf', p, x + 0.3 * 2 * x, y + 0.3 * 2 * y, C.yellow, { from: [x, y], sw: 3 }),
             vec('gg', p, x + 0.3, y + 0.3, C.pink, { from: [x, y], sw: 2.5, dash: '4 3' }),
             dot('pt', ...toPx(p, x, y), C.yellow, 6),
-            rect('panel', 266, 12, 126, 50, { rx: 8, fill: '#0d1117e6', stroke: C.faint, sw: 1 }),
+            rect('panel', 266, 12, 126, 50, { rx: 8, fill: '#121a2ae6', stroke: C.faint, sw: 1 }),
             label('pv', 329, 28, `(${round(x, 2)}, ${round(y, 2)})`, C.yellow, { anchor: 'middle', size: 12 }),
             label('fv', 329, 48, `x² + y² = ${round(value(x, y), 2)}`, C.cyan, { anchor: 'middle', size: 12 }),
             extra,

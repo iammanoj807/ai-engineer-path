@@ -167,7 +167,7 @@ const LessonPreview = () => {
                 width: '100%',
                 p: { xs: 2, sm: 2.75 },
                 borderRadius: 4,
-                bgcolor: '#151921',
+                bgcolor: '#1f283b',
                 border: `1px solid ${LINE}`,
                 boxShadow: '0 30px 80px -30px rgba(0,0,0,0.8)',
                 textAlign: 'left',
@@ -370,7 +370,7 @@ export const CourseShowcase = ({ onShowPath }: { onShowPath: (id: Course) => voi
                             p: { xs: 2.5, sm: 3 },
                             borderRadius: 4,
                             border: `1px solid ${LINE}`,
-                            background: `linear-gradient(180deg, ${course.colour}1a 0%, rgba(21,25,33,0) 42%), #151921`,
+                            background: `linear-gradient(180deg, ${course.colour}1a 0%, rgba(31,40,59,0) 42%), #1f283b`,
                             overflow: 'hidden',
                         }}
                     >
@@ -451,7 +451,7 @@ export const LessonAnatomy = () => (
             {LESSON_PARTS.map(({ icon: Icon, colour, title, text }) => (
                 <Box
                     key={title}
-                    sx={{ display: 'flex', gap: 1.75, alignItems: 'flex-start', p: 2, borderRadius: 3, border: `1px solid ${LINE}`, bgcolor: '#151921' }}
+                    sx={{ display: 'flex', gap: 1.75, alignItems: 'flex-start', p: 2, borderRadius: 3, border: `1px solid ${LINE}`, bgcolor: '#1f283b' }}
                 >
                     <Box sx={{ width: 42, height: 42, flexShrink: 0, borderRadius: 2.5, display: 'grid', placeItems: 'center', bgcolor: `${colour}1f`, color: colour }}>
                         <Icon />

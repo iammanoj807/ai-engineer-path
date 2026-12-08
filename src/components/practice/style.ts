@@ -9,7 +9,7 @@ import type { CardOutcome } from '../../practice/sql';
 export type { CardOutcome } from '../../practice/sql';
 
 export const WRONG = '#ef9a9a';
-export const PANEL = '#0f131b';
+export const PANEL = '#1a2236';
 export const RIGHT = CONFIDENT;
 
 export const bigButton = {

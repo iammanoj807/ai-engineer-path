@@ -2,6 +2,7 @@ import React from 'react';
 import ReactDOM from 'react-dom/client';
 import { CssBaseline, ThemeProvider, createTheme } from '@mui/material';
 import App from './App';
+import { SURFACE } from './components/app/colours';
 import { startAccount, wasSignedIn } from './services/account';
 import { addressFromHash } from './game/addresses';
 import { keepPrerendered } from './game/prerendered';
@@ -33,7 +34,7 @@ const theme = createTheme({
         mode: 'dark',
         primary: { main: '#2979ff' },
         secondary: { main: '#00e5ff' },
-        background: { default: '#0B0E14', paper: '#151921' },
+        background: { default: SURFACE.page, paper: SURFACE.paper },
         text: { primary: '#d7d2ce', secondary: '#b0bec5' },
     },
     typography: {

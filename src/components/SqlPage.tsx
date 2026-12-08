@@ -773,7 +773,7 @@ const CheatSheet = () => {
                             p: 1.5,
                             borderRadius: 2,
                             overflowX: 'auto',
-                            bgcolor: '#000',
+                            bgcolor: '#0f1523',
                             border: '1px solid rgba(255,255,255,0.08)',
                             fontFamily: MONO,
                             fontSize: px(t.code),

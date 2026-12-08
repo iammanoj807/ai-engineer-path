@@ -275,7 +275,7 @@ export const SqlRunBox = ({
                         style: { fontFamily: MONO, fontSize: px(t.code), lineHeight: 1.55 },
                     },
                 }}
-                sx={{ '& .MuiInputBase-root': { bgcolor: '#000' } }}
+                sx={{ '& .MuiInputBase-root': { bgcolor: '#0f1523' } }}
             />
             <Stack direction="row" spacing={1} alignItems="center" flexWrap="wrap" useFlexGap sx={{ mt: 1 }}>
                 <Button
@@ -732,7 +732,7 @@ export const FloatingSqlBox = ({
                     width: { lg: QUICK_BOX_WIDTH },
                     maxHeight: { xs: '55vh', lg: '75vh' },
                     pb: { xs: 'env(safe-area-inset-bottom)', lg: 0 },
-                    bgcolor: '#151921',
+                    bgcolor: '#1f283b',
                     backgroundImage: 'none',
                     border: '1px solid rgba(255,255,255,0.12)',
                     borderRadius: { xs: '16px 16px 0 0', lg: 3 },

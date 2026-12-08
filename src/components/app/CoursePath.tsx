@@ -159,7 +159,7 @@ const TopicNode = ({
                 {practised && (
                     <Box
                         aria-hidden
-                        sx={{ position: 'absolute', top: -4, right: -4, zIndex: 1, width: 22, height: 22, borderRadius: '50%', bgcolor: XP_GOLD, border: '2px solid #0B0E14', display: 'grid', placeItems: 'center' }}
+                        sx={{ position: 'absolute', top: -4, right: -4, zIndex: 1, width: 22, height: 22, borderRadius: '50%', bgcolor: XP_GOLD, border: '2px solid #161d2e', display: 'grid', placeItems: 'center' }}
                     >
                         <BoltRoundedIcon sx={{ fontSize: 14, color: '#0B0E14' }} />
                     </Box>

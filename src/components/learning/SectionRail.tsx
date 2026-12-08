@@ -216,7 +216,7 @@ export const SectionRail = () => {
                             maxHeight: '70vh',
                             overflowY: 'auto',
                             p: 1,
-                            bgcolor: '#151921',
+                            bgcolor: '#1f283b',
                             backgroundImage: 'none',
                             border: '1px solid rgba(255,255,255,0.12)',
                             borderRadius: 2,

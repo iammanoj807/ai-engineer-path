@@ -15,16 +15,22 @@ const DIAGRAM_BG = 'rgba(255,255,255,0.04)';
 
 /**
  * Mermaid's dark theme draws pie slices in near-black browns and charts on a
- * grey block. These use the app's own accents instead. They only touch pie
- * charts and xy charts, so every other kind of diagram keeps the dark theme as it is.
+ * grey block. These use the app's own accents instead. Apart from the fill of
+ * boxes and table rows, they only touch pie charts and xy charts, so every other
+ * part of a diagram keeps the dark theme as it is.
  */
 const CHART_TEXT = '#d7d2ce';
 const CHART_LINE = 'rgba(255,255,255,0.45)';
 const CHART_COLOURS = ['#4dd0e1', '#ffca28', '#66bb6a', '#ff8a65', '#ba68c8', '#4fc3f7', '#aed581', '#f06292'];
 const CHART_THEME = {
+    // Boxes and table rows: the dark theme fills them near-black, which stands out
+    // on the navy page. These are the page's own colours (SURFACE in app/colours.ts).
+    mainBkg: '#161d2e',
+    rowOdd: '#1f283b',
+    rowEven: '#161d2e',
     ...Object.fromEntries(CHART_COLOURS.map((colour, index) => [`pie${index + 1}`, colour])),
     pieOpacity: '0.9',
-    pieStrokeColor: '#151921',
+    pieStrokeColor: '#1f283b',
     pieOuterStrokeColor: 'rgba(255,255,255,0.2)',
     pieSectionTextColor: '#0b0f14',
     pieTitleTextColor: '#d7d2ce',
@@ -180,7 +186,7 @@ export const MermaidDiagram = ({ code, caption, title }: { code: string; caption
                         </Typography>
                         <Box
                             component="pre"
-                            sx={{ m: 0, p: 1.5, borderRadius: 1.5, bgcolor: '#000', overflowX: 'auto', fontSize: px(t.code), lineHeight: 1.55, color: 'text.primary' }}
+                            sx={{ m: 0, p: 1.5, borderRadius: 1.5, bgcolor: '#0f1523', overflowX: 'auto', fontSize: px(t.code), lineHeight: 1.55, color: 'text.primary' }}
                         >
                             {code}
                         </Box>

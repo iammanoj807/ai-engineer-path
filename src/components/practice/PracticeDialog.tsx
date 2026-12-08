@@ -11,7 +11,7 @@ import type { DueLesson } from '../../game/review';
 const PracticeSession = lazy(() => import('./PracticeSession'));
 
 const Waiting = ({ guide, onClose }: { guide: Guide; onClose: () => void }) => (
-    <Dialog open onClose={onClose} maxWidth="xs" fullWidth slotProps={{ paper: { sx: { bgcolor: '#0f131b', backgroundImage: 'none', borderRadius: 3 } } }}>
+    <Dialog open onClose={onClose} maxWidth="xs" fullWidth slotProps={{ paper: { sx: { bgcolor: '#1a2236', backgroundImage: 'none', borderRadius: 3 } } }}>
         <Stack alignItems="center" spacing={2} sx={{ p: 5, textAlign: 'center' }}>
             <Mascot mood="think" size={110} who={guide} />
             <Typography sx={{ fontWeight: 800, fontSize: '1.2rem' }}>Getting your practice ready…</Typography>

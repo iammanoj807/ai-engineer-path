@@ -7,7 +7,7 @@
      writes, before the app has loaded. */
   color-scheme: dark;
   color: #d7d2ce;
-  background-color: #0B0E14;
+  background-color: #161d2e;
 
   font-synthesis: none;
   text-rendering: optimizeLegibility;
@@ -42,7 +42,7 @@ button {
   font-size: 1em;
   font-weight: 500;
   font-family: inherit;
-  background-color: #1a1a1a;
+  background-color: #1a2236;
   cursor: pointer;
   transition: border-color 0.25s;
 }
@@ -68,7 +68,7 @@ button:focus-visible {
   line-height: 1.65;
 }
 #root > .seo-page {
-  background: #0B0E14;
+  background: #161d2e;
   min-height: 100vh;
   max-width: none;
   padding-left: max(16px, calc((100% - 820px) / 2));
@@ -81,7 +81,7 @@ button:focus-visible {
 .seo-page .seo-trail { font-size: 0.9rem; color: #b0bec5; }
 .seo-page .seo-lessons li { margin: 0.35em 0; }
 .seo-page .seo-next { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; margin: 2em 0 1em; }
-.seo-page pre { background: #151921; padding: 12px; border-radius: 8px; overflow-x: auto; }
+.seo-page pre { background: #1f283b; padding: 12px; border-radius: 8px; overflow-x: auto; }
 
 /* The top bar the build writes into every page (vite.config.ts), drawn like the
    app's own (components/app/TopBar.tsx), so nothing moves when the app takes over. */
@@ -94,7 +94,7 @@ button:focus-visible {
   gap: 12px;
   height: 60px;
   padding: 0 16px;
-  background: rgba(11, 14, 20, 0.92);
+  background: rgba(22, 29, 46, 0.92);
   border-bottom: 1px solid rgba(255, 255, 255, 0.08);
   font-family: "Plus Jakarta Sans", "Inter", "Roboto", "Helvetica", "Arial", sans-serif;
 }

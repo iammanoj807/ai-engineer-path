@@ -16,7 +16,7 @@ import InfoOutlinedIcon from '@mui/icons-material/InfoOutlined';
 
 /** A dialog for a course's reference content, the same look everywhere. */
 const ReferenceDialog = ({ title, open, onClose, children }: { title: string; open: boolean; onClose: () => void; children: ReactNode }) => (
-    <Dialog open={open} onClose={onClose} fullWidth maxWidth="md" scroll="paper" slotProps={{ paper: { sx: { bgcolor: '#121722', backgroundImage: 'none', borderRadius: 3 } } }}>
+    <Dialog open={open} onClose={onClose} fullWidth maxWidth="md" scroll="paper" slotProps={{ paper: { sx: { bgcolor: '#1a2236', backgroundImage: 'none', borderRadius: 3 } } }}>
         <DialogTitle sx={{ fontWeight: 800, pr: 7 }}>
             {title}
             <IconButton onClick={onClose} aria-label="Close" sx={{ position: 'absolute', right: 10, top: 10 }}>

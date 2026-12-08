@@ -94,7 +94,7 @@ const srp = (): AnimationSpec => {
 
 const ocp = (): AnimationSpec => {
     const chain = (lines: string[], on: number | null) => [
-        rect('code', 20, 30, 200, 20 + lines.length * 17, { rx: 8, fill: '#161c24ff', stroke: on === null ? C.faint : C.red, sw: on === null ? 1 : 2 }),
+        rect('code', 20, 30, 200, 20 + lines.length * 17, { rx: 8, fill: '#1a2334ff', stroke: on === null ? C.faint : C.red, sw: on === null ? 1 : 2 }),
         text('code-t', 120, 22, 'PriceCalculator.total()', { size: 10, fill: C.grey, weight: 700, mono: true }),
         ...lines.map((l, i) => text(`cl${i}`, 30, 44 + i * 17, indent(l), { size: 10, fill: i === on ? C.red : C.ink, weight: 600, mono: true, anchor: 'start' })),
     ];
@@ -123,7 +123,7 @@ const lsp = (): AnimationSpec => {
         text('shape-t', 230 + (w * unit) / 2, 40 + (h * unit) / 2, labelText, { size: 12, fill: C.ink, weight: 800, mono: true }),
     ];
     const codeLines = (result: string, color: string) => [
-        rect('code', 10, 30, 196, 104, { rx: 8, fill: '#161c24ff', stroke: C.faint, sw: 1 }),
+        rect('code', 10, 30, 196, 104, { rx: 8, fill: '#1a2334ff', stroke: C.faint, sw: 1 }),
         ...['s.set_width(5)', 's.set_height(4)', 'assert s.area() == 20'].map((l, i) => text(`c${i}`, 20, 50 + i * 20, l, { size: 11, fill: C.ink, weight: 600, mono: true, anchor: 'start' })),
         text('res', 20, 116, result, { size: 11, fill: color, weight: 800, mono: true, anchor: 'start' }),
     ];

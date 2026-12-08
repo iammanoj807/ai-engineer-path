@@ -546,7 +546,7 @@ export const AnimatedScene = ({ spec, accent }: { spec: AnimationSpec; accent: s
                 overflow: 'hidden',
                 border: '1px solid',
                 borderColor: `${accent}55`,
-                bgcolor: '#0d1117',
+                bgcolor: '#121a2a',
             }}
         >
             <Stack direction="row" alignItems="center" spacing={1} sx={{ px: 2, pt: 1.5, flexWrap: 'wrap' }} useFlexGap>
@@ -578,7 +578,7 @@ export const AnimatedScene = ({ spec, accent }: { spec: AnimationSpec; accent: s
                 fullScreen
                 open={big}
                 onClose={closeBig}
-                slotProps={{ paper: { 'aria-label': `${spec.title}: bigger picture`, sx: { bgcolor: '#0d1117', backgroundImage: 'none', overflow: 'hidden' } } }}
+                slotProps={{ paper: { 'aria-label': `${spec.title}: bigger picture`, sx: { bgcolor: '#121a2a', backgroundImage: 'none', overflow: 'hidden' } } }}
             >
                 <Box
                     sx={{

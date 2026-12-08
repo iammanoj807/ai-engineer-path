@@ -201,7 +201,7 @@ const TopBar = () => {
         <AppBar
             position="sticky"
             elevation={0}
-            sx={{ bgcolor: 'rgba(11,14,20,0.92)', backdropFilter: 'blur(8px)', borderBottom: '1px solid rgba(255,255,255,0.08)' }}
+            sx={{ bgcolor: 'rgba(22,29,46,0.92)', backdropFilter: 'blur(8px)', borderBottom: '1px solid rgba(255,255,255,0.08)' }}
         >
             <Toolbar sx={{ gap: 1.5, minHeight: { xs: 60 }, px: { xs: 2, md: 4 } }}>
                 <IconButton

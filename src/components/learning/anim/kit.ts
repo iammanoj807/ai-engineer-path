@@ -18,9 +18,9 @@ export const C = {
     grey: '#90a4ae',
     ink: '#e6edf3',
     dim: '#6b7785',
-    faint: '#2a333e',
-    panel: '#161c24',
-    bg: '#0d1117',
+    faint: '#2b3548',
+    panel: '#1a2334',
+    bg: '#121a2a',
 } as const;
 
 /** The same colour, see-through: for fills behind text. */

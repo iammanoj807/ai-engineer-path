@@ -125,7 +125,7 @@ export const sqlBlock = (lines: string[], y = 4, color: string = C.cyan, width =
 };
 
 const sqlStrip = (lines: string[], y: number, color: string, width: number): Shape[] => [
-    rect('sql-bg', 6, y, width, 8 + lines.length * 14, { rx: 6, fill: '#161c24ff', stroke: C.faint, sw: 1 }),
+    rect('sql-bg', 6, y, width, 8 + lines.length * 14, { rx: 6, fill: '#1a2334ff', stroke: C.faint, sw: 1 }),
     // SVG collapses spaces, so indentation is kept with non-breaking ones.
     ...lines.map((line, i) => text(`sql${i}`, 14, y + 11 + i * 14, line.replace(/^ +/, lead => '\u00a0'.repeat(lead.length)), { size: 11, fill: color, weight: 700, anchor: 'start', mono: true })),
 ];

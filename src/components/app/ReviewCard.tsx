@@ -38,7 +38,7 @@ const ReviewCard = ({ progress }: { progress: ReturnType<typeof useGameStats>['p
         .sort((a, b) => a.day.localeCompare(b.day))[0];
 
     return (
-        <Box sx={{ ...CARD, mb: 4, borderColor: total ? `${ACCENT}66` : undefined, background: total ? `linear-gradient(135deg, ${ACCENT}1a, rgba(21,25,33,1) 55%)` : undefined }}>
+        <Box sx={{ ...CARD, mb: 4, borderColor: total ? `${ACCENT}66` : undefined, background: total ? `linear-gradient(135deg, ${ACCENT}1a, rgba(31,40,59,1) 55%)` : undefined }}>
             <Stack direction={{ xs: 'column', sm: 'row' }} spacing={2} alignItems={{ xs: 'flex-start', sm: 'center' }}>
                 <Box sx={{ width: 48, height: 48, flexShrink: 0, borderRadius: 3, display: 'grid', placeItems: 'center', bgcolor: `${ACCENT}24`, color: ACCENT }}>
                     <EventRepeatRoundedIcon />

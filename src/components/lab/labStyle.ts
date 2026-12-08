@@ -9,7 +9,7 @@ export const ACCENT_HOVER = '#c5b3e6';
 /** How long each hour of the day stays on screen while it plays. */
 export const HOUR_MS = 380;
 
-export const CARD = { p: { xs: 2, sm: 2.5 }, borderRadius: 3, bgcolor: '#0d1117', border: '1px solid rgba(255,255,255,0.08)' } as const;
+export const CARD = { p: { xs: 2, sm: 2.5 }, borderRadius: 3, bgcolor: '#1a2236', border: '1px solid rgba(255,255,255,0.08)' } as const;
 
 /** Leaves room for the sticky top bar when the page scrolls to a card. */
 export const SCROLL_MARGIN = 76;

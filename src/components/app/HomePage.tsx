@@ -138,7 +138,7 @@ const DailyGoalCard = ({ today, streak, activity }: { today: number; streak: num
                                                 alignItems: 'center',
                                                 justifyContent: 'center',
                                                 bgcolor: xp > 0 ? FLAME : 'rgba(255,255,255,0.1)',
-                                                boxShadow: isToday ? `0 0 0 2px #0f131b, 0 0 0 4px ${xp > 0 ? FLAME : 'rgba(255,255,255,0.35)'}` : 'none',
+                                                boxShadow: isToday ? `0 0 0 2px #1f283b, 0 0 0 4px ${xp > 0 ? FLAME : 'rgba(255,255,255,0.35)'}` : 'none',
                                             }}
                                         >
                                             {xp > 0 && <CheckRoundedIcon sx={{ fontSize: 20, color: '#1b1206' }} />}

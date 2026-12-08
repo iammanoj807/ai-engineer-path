@@ -244,7 +244,7 @@ const QueryCard = ({
                             style: { fontFamily: MONO, fontSize: '1rem', lineHeight: 1.55 },
                         },
                     }}
-                    sx={{ '& .MuiInputBase-root': { bgcolor: '#000' } }}
+                    sx={{ '& .MuiInputBase-root': { bgcolor: '#0f1523' } }}
                 />
                 <Typography variant="caption" sx={{ display: 'block', color: 'text.secondary', mt: 0.75 }}>
                     It runs on the practice database. Ctrl or ⌘ + Enter checks it.

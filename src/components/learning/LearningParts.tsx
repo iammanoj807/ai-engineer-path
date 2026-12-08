@@ -483,7 +483,7 @@ export const CodeBlock = ({ code, language }: { code: string; language?: string 
             <SyntaxHighlighter
                 language={language ?? 'python'}
                 style={vscDarkPlus}
-                customStyle={{ margin: 0, padding: '14px 16px', backgroundColor: '#000000', fontSize: px(t.code), lineHeight: 1.55 }}
+                customStyle={{ margin: 0, padding: '14px 16px', backgroundColor: '#0f1523', fontSize: px(t.code), lineHeight: 1.55 }}
             >
                 {code}
             </SyntaxHighlighter>

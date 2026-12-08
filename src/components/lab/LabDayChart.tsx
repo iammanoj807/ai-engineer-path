@@ -18,8 +18,8 @@ const AXIS = 22;
 const MONO = 'ui-monospace, SFMono-Regular, Menlo, Consolas, monospace';
 
 /** The surface the charts sit on, for the 2px gaps and rings. */
-const SURFACE = '#0d1117';
-const GRID = '#2a333e';
+const SURFACE = '#121a2a';
+const GRID = '#2b3548';
 const TEXT = '#b0bec5';
 const INK = '#e6edf3';
 const SERIES = C.blue;
@@ -193,7 +193,7 @@ export const LabDayChart = ({
                         left: tipLeft,
                         transform: shown! > 15 ? 'translateX(calc(-100% - 12px))' : 'translateX(12px)',
                         pointerEvents: 'none',
-                        bgcolor: '#151921',
+                        bgcolor: '#1f283b',
                         border: '1px solid rgba(255,255,255,0.15)',
                         borderRadius: 1.5,
                         px: 1.25,

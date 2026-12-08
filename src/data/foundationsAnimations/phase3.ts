@@ -520,7 +520,7 @@ const trainingLoop = (): AnimationSpec => {
         return i === on ? lit(shape, color) : shape;
     });
     const codePanel = (on: number) => [
-        rect('code-bg', 214, 40, 182, 148, { rx: 8, fill: '#000000', stroke: C.faint, sw: 1 }),
+        rect('code-bg', 214, 40, 182, 148, { rx: 8, fill: '#0f1523', stroke: C.faint, sw: 1 }),
         code.map((lineText, i) => [
             i === on && rect(`hl`, 218, 50 + i * 22, 174, 20, { rx: 4, fill: tint(steps[i][2], 0.3) }),
             text(`c${i}`, 222, 60 + i * 22, lineText, { size: 10, mono: true, fill: i === on ? C.ink : C.dim, anchor: 'start' }),

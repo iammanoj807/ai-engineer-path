@@ -47,7 +47,7 @@ const DeleteAccountDialog = ({ onClose }: { onClose: () => void }) => {
             maxWidth="xs"
             fullWidth
             aria-labelledby="delete-account-title"
-            slotProps={{ paper: { sx: { bgcolor: '#0f131b', backgroundImage: 'none', borderRadius: 3 } } }}
+            slotProps={{ paper: { sx: { bgcolor: '#1a2236', backgroundImage: 'none', borderRadius: 3 } } }}
         >
             {step === 'done' ? (
                 <>

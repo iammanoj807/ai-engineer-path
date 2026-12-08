@@ -88,7 +88,7 @@ const GuidesScene = () => {
                 pt: { xs: 2.5, sm: 3 },
                 pb: 1.5,
                 border: '1px solid rgba(255,255,255,0.08)',
-                background: 'radial-gradient(ellipse at 50% 100%, rgba(41,121,255,0.2), transparent 62%), #121722',
+                background: 'radial-gradient(ellipse at 50% 100%, rgba(41,121,255,0.2), transparent 62%), #1a2236',
             }}
         >
             {/* The chalkboard. */}
